@@ -1,25 +1,19 @@
 Comando: ip | Descripción: Muestra todas las interfaces asociadas a la IP address | Ejemplos: ip -4 addr
-Parámetros: (i)> muestra y modifica las interfacez de la red, (addr/a)> mostrar y modificar protocolos, (r): mostrar y alterar la tabla de rutas, (n): monitor
--------------------------------------------------------------------------------------------------------------------------------------------
-Comando: lsb release -a | Descripción: | Ejemplos: 
--------------------------------------------------------------------------------------------------------------------------------------------
-Comando: exit | Descripción: | Ejemplos: 
--------------------------------------------------------------------------------------------------------------------------------------------
-Comando: clear | Descripción: | Ejemplos: 
--------------------------------------------------------------------------------------------------------------------------------------------
-Comando: pwd | Descripción: | Ejemplos: 
--------------------------------------------------------------------------------------------------------------------------------------------
-Comando: /home | Descripción: | Ejemplos: 
--------------------------------------------------------------------------------------------------------------------------------------------
-Comando: touch / .txt | Descripción: | Ejemplos: 
--------------------------------------------------------------------------------------------------------------------------------------------
-Comando: nano | Descripción: | Ejemplos: 
--------------------------------------------------------------------------------------------------------------------------------------------
-Comando: cat | Descripción: | Ejemplos:  ver archivo sin editarlo
--------------------------------------------------------------------------------------------------------------------------------------------
-sudo apt
-sudo apt search
-sudo apt install thunderbird
-sudo apt install terminator
-Comando: sudo apt| Descripción: | Ejemplos: 
---------------------------------------------------------------------------------------------------------------------------------------------
+Parámetros: (i)> muestra y modifica las interfacez de la red, (addr/a)> mostrar y modificar protocolos, (r): mostrar y alterar la tabla de rutas, (n): mostrar y manipular objetos vencinos
+-----------------------------------------------------------------------------------------------------------------------------
+Comando: lsb_release | Parámetros: -v: Muestra la version LSB, -i;--id: muestra la cadena string del distribuidor, -d;--description: muestra la linea de cadena de texto de la distribucion. | Descripción:  muestra una distribucion específica de información | Ejemplos: lsb_release -a
+-----------------------------------------------------------------------------------------------------------------------------
+Comando: exit | Parámetros: N/A | Descripción: se usa para salir de la ventana de shell que se está ejecutando | Ejemplos: $exit
+-----------------------------------------------------------------------------------------------------------------------------
+Comando: clear | Parámetros: N/A | Descripción: Sirve para borrar toda la información o data escrita en el shell | Ejemplos:  $ clear
+-----------------------------------------------------------------------------------------------------------------------------
+Comando: pwd | Parámetros: -L: muestra el path simbólico, -P: muestra el path actual  | Descripción: muestra los paths de diferentes archivos | Ejemplos: /logs$ /bin/pwd
+-----------------------------------------------------------------------------------------------------------------------------
+Comando: /home | Parámetros:N/A | Descripción: Hace la redireccion al incio | Ejemplos: /home
+-----------------------------------------------------------------------------------------------------------------------------
+Comando: touch | Parámetros: -a: puede acceder a algún documento, -c: es usado para crear o no un archivo, -c-d: usado para accesar y modificar el tiempo,  -m: es usado para cambiar la modificación del tiempo, -: es usado para reemplazar un archivo con otro, -t: esto es usado para crear un archivo usando un tiempo específico  | Descripción: es un comando usado para crear, cambiar y modificar el tiempo de un archivo | Ejemplos: touch Doc1
+-----------------------------------------------------------------------------------------------------------------------------
+Comando: cat | Parámetros: N/A | Descripción: es usada para leer archivos sin editarlos, puede crear, ver y concatenar archivos | Ejemplos:  $cat file 1file2
+-----------------------------------------------------------------------------------------------------------------------------
+Comando: apt| Parámetros: apt update: es básicamente una base de datos que contiene los registros de actualizaciones de los paquetes de todos los repositorios disponibles y habilitados dentro del sistema, apt full-upgrade: es para remover los paquetes instalados, apt install: este es para instalar los paquetes, apt remover: esta sirve para remover algún paquete instalada, apt autoremove: cuando un paquete depende de otro en el sistema, o algún paquete externo, este comando ayuda a instalar esos otros paquetes, apt list: este comando permite mostrar todas las listas de paquetes, incluyendo información de versiones, arquitecturas,etc, apt search: permite buscar algún paquete en específico, apt show: muestra la información de cada paquet, sus dependencias, tamaño, etc. 
+----------------------------------------------------------------------------------------------------------------------------
