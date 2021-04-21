@@ -36,6 +36,27 @@ Comando: ls | Parámetros: -a: muestra archivos del directorio actual, -t: orden
 Comando: mkdir | Parámetros: N/A | Descripción: es usado para crear un nuevo subdirectorio o carpeta en el sistema de archivos | Ejemplos: mkdir Carlos
 ----------------------------------------------------------------------------------------------------------------------------
 Comando: cd | Parámetros: N/A | Descripción: es usado para cambiar directorio de trabajo 
+----------------------------------------------------------------------------------------------------------------------------
+Comando: | Parámetros: | Descripción: | Ejemplos: 
+----------------------------------------------------------------------------------------------------------------------------
+Comando: pacman | Parámetros: -Syu: se encarga de actualizar el software, -Syuu: este comando fuerza la actualización de los paquetes, -Ss -paquete-: busca el paquete especifico por medio del parametro, -Qs paquete: este busca un paquete ya instalado para mostrar la informacion, -S paquete1 paquete2: este comando instala varios paquetes a la vez, -Sw paquet1e: este descarga un paquete sin cuestion de instalarlo desde un inicio, -R paquete1: este comando desisntala el paquete especificado por el parametro, paccache -r: este comando a diferencia de los otros borra  | Descripción: pacman es un comando que se encarga de gestionar todos los paquetes de todas las aplicaciones
+----------------------------------------------------------------------------------------------------------------------------
+Comando: ssh | Parámetros: N/A | Descripción: este comando provee comunicacion encriptada y segura entre dos sistemas sobre la red la cual no es segura | Ejemplos: ssh miusuario@nombreservidor.nombredominio
+----------------------------------------------------------------------------------------------------------------------------
+Comando: cat/proc/meminfo | Parámetros: N/A | Descripción: este comando funciona para observar el contenido que tiene un archivo, tales como los buffers, memoria, etc. | Ejemplos: N/A
+----------------------------------------------------------------------------------------------------------------------------
+Comando: cat/proc/sys/vm/swappiness | Parámetros: N/A | Descripción: este comando ubica fácilmente un archivo swap y su paso | Ejemplos: N/A
+----------------------------------------------------------------------------------------------------------------------------
+Comando: sudo | Parámetros: mkdir, apt install, apt-get, apt-update, mount | Descripción: este comando permite que los usuarios puedan ejecutar programas con los privilegios de seguridad tipo root| Ejemplos: sudo install netbeans, sudo apt install gnome, sudo mount, sudo apt-update
+----------------------------------------------------------------------------------------------------------------------------
+Comando: hostname | Parámetros: --fqdn, -i, -f, -a | Descripción: este comando funciona para establecer, obtener info, cambiar nombres etc de un equipo, además de la información propia del sistema| Ejemplos: N/A
+----------------------------------------------------------------------------------------------------------------------------
+Comando: apt | Parámetros: list, search, install, autoremove, update, upgrade, full-upgrade, edit-sources | Descripción: apt es un comando que de manera general se encarga de la instalación y eliminacion de paquetes/programas | Ejemplos: apt install glances, apt update, apt install netbeans
+----------------------------------------------------------------------------------------------------------------------------
+Comando: echo | Parámetros: N/A| Descripción: este comando se utiliza para obtener la información de la versión de control del shell instalado | Ejemplos: N/A
+----------------------------------------------------------------------------------------------------------------------------
+Comando: chmod| Parámetros: 777, 755, u, -c, -f, -R, -rwx, 666 | Descripción: este comando se encarga de cambiar los permisos de los archivos o directorios, cambiando reglas y demás para así definir un nuevo rol al usuario sobre el archivo que se desea acceder | Ejemplos: chmod 777 carlos(nombre carpeta), chmod -R 755 miarchivo, chmod 755 miarchivo.txt, 
+----------------------------------------------------------------------------------------------------------------------------
 
 
 
