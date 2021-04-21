@@ -57,7 +57,7 @@ Comando: echo | Parámetros: N/A| Descripción: este comando se utiliza para obt
 ----------------------------------------------------------------------------------------------------------------------------
 Comando: chmod| Parámetros: 777, 755, u, -c, -f, -R, -rwx, 666 | Descripción: este comando se encarga de cambiar los permisos de los archivos o directorios, cambiando reglas y demás para así definir un nuevo rol al usuario sobre el archivo que se desea acceder | Ejemplos: chmod 777 carlos(nombre carpeta), chmod -R 755 miarchivo, chmod 755 miarchivo.txt, 
 ----------------------------------------------------------------------------------------------------------------------------
-
+Comando: df | Parámetros: -h, -i, -a, -all | Descripción: este comando tiene la función de informar el espacio total, ocupado o incluso libre de toda la información de sistema | Ejemplos:df -h, df -i, df -a
 
 
 
